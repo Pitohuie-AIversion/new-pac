@@ -6,10 +6,15 @@ on:
   workflow_dispatch:       # 支持手动触发
 
 permissions:
-  contents: write  # 允许写入仓库内容
+  contents: read
 
 jobs:
   update-wiki-readme:
+    # The update script and push destinations belong to the upstream repository.
+    # Never grant this scheduled job a write token in a fork.
+    if: github.repository == 'Alvin9999/new-pac'
+    permissions:
+      contents: write
     runs-on: ubuntu-latest
 
     steps:
