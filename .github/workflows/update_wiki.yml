@@ -20,7 +20,7 @@ jobs:
     steps:
       # 1. 检出主仓库（包含 README.md 和脚本）
       - name: Checkout Main Repository
-        uses: actions/checkout@v3
+        uses: actions/checkout@9c091bb21b7c1c1d1991bb908d89e4e9dddfe3e0 # v7.0.0
         with:
           fetch-depth: 0
 
@@ -31,7 +31,7 @@ jobs:
 
       # 3. 设置 Python 环境
       - name: Set up Python
-        uses: actions/setup-python@v4
+        uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1 # v6.3.0
         with:
           python-version: '3.x'
 
